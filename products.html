@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BazaarGo — Products</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">BazaarGo</a>
+      <button class="menu-btn" aria-label="menu">
+          <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="products.html">Products</a>
+        <a class="nav-link" href="cart.html">Cart <span id="cartCountProducts" class="badge">0</span></a>
+        <a class="nav-link" href="login.html" id="loginLinkProducts">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <p id="notFound" class="muted hidden">Sorry, product not found</p>
+
+      <h2 class="section-title">All Products</h2>
+      <div id="productsGrid" class="grid"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>BazaarGo</div>
+      <div class="muted"><span id="yearProducts"></span></div>
+    </div>
+  </footer>
+
+</body>
+</html>

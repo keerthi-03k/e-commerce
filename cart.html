@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BazaarGo - Cart</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">BazaarGo</a>
+      <button class="menu-btn" aria-label="menu">
+          <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="products.html">Products</a>
+        <a class="nav-link active" href="cart.html">Cart</a>
+        <a class="nav-link" href="login.html" id="loginLinkCart">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h2>Your Cart</h2>
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="cart-summary">
+        <div class="total">Total: <strong id="cartTotal">$0</strong></div>
+        <div>
+          <button class="btn" id="placeOrderBtn">Place Order</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

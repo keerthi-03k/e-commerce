@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BazaarGo — Home</title>
+
+  <!-- icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <!-- styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- main script -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">BazaarGo</a>
+
+      <button class="menu-btn" aria-label="menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="products.html">Products</a>
+        <a class="nav-link" href="cart.html">Cart <span id="cartCountHome" class="badge">0</span></a>
+        <a class="nav-link" href="login.html" id="loginLinkHome">Login</a>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>Deals you will love - curated just for you</h1>
+        <p class="muted">Top picks - Limited time offers - Secure checkout</p>
+      </div>
+
+      <div class="hero-img-wrap">
+        <img src="decor.jpeg" alt="Hero" class="hero-img">
+        <div class="note"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- featured (discount) -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Discount Products</h2>
+      <div id="discountGrid" class="grid"></div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>BazaarGo - Happy shopping</div>
+      <div class="muted"><span id="yearHome"></span></div>
+    </div>
+  </footer>
+
+</body>
+</html>
